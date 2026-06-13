@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>นักสำรวจวงจรตรรกะ — เกมวิทยาการคำนวณ ม.3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <h1>นักสำรวจวงจรตรรกะ</h1>
+        <p class="subtitle">สลับสวิตช์ แล้วค้นหาทุกแบบที่ทำให้หลอดไฟติด — วิทยาการคำนวณ ม.3</p>
+      </div>
+      <span id="level-label" class="badge"></span>
+    </header>
+
+    <main class="content">
+      <div class="circuit-box">
+        <svg id="circuit" viewBox="0 0 280 180" role="img">
+          <title>วงจรตรรกะ</title>
+          <desc>แสดงสวิตช์อินพุตเชื่อมเข้าเกตตรรกะและหลอดไฟเอาต์พุต</desc>
+        </svg>
+      </div>
+
+      <div class="panel">
+        <p class="section-label">สวิตช์อินพุต</p>
+        <div id="switches" class="switches"></div>
+
+        <div id="formula" class="formula"></div>
+
+        <p class="section-label">
+          ภารกิจ: ค้นหาแบบที่หลอดไฟติดให้ครบ
+          (<span id="found-count">0</span>/<span id="total-count">0</span>)
+        </p>
+        <div id="combo-grid" class="combo-grid"></div>
+      </div>
+    </main>
+
+    <div id="msg" class="msg"></div>
+
+    <footer class="footer">
+      <button id="reset-btn" class="ghost-btn">เริ่มด่านนี้ใหม่</button>
+      <button id="restart-all-btn" class="ghost-btn">เริ่มเกมใหม่ทั้งหมด</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
